@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "validador-br"
+version = "0.1.0"
+description = "Valida, formata, limpa e gera documentos brasileiros, com suporte completo ao CNPJ alfanumérico."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Kevym Luccas" }]
+keywords = [
+    "cpf",
+    "cnpj",
+    "cnpj-alfanumerico",
+    "validacao",
+    "brasil",
+    "nfe",
+    "chave-de-acesso",
+    "placa",
+    "renavam",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Natural Language :: Portuguese (Brazilian)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/KevymLuccas/validador-br"
+Issues = "https://github.com/KevymLuccas/validador-br/issues"
+
+[project.scripts]
+validador-br = "validador_br.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/validador_br"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
