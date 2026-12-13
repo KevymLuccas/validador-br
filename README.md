@@ -7,6 +7,8 @@
 
 Valida, formata, limpa e gera documentos brasileiros em Python puro — já pronto para o **CNPJ alfanumérico** que a Receita Federal começa a emitir em julho de 2026.
 
+<p align="center"><img src="docs/terminal.png" alt="validador-br rodando no terminal" width="90%"></p>
+
 ## O problema
 
 A partir de julho de 2026, novos CNPJs podem ter letras: `12.ABC.345/01DE-35` é um CNPJ válido. Validadores que aceitam apenas dígitos vão rejeitar clientes, fornecedores e notas fiscais legítimas. E o problema não fica só no cadastro: o CNPJ do emitente faz parte da **chave de acesso** da NF-e, que também passa a ter letras.
